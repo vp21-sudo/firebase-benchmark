@@ -1,6 +1,6 @@
 # Firestore Benchmark
 
-![Application image](https://sthreepublicproject.s3.ap-south-1.amazonaws.com/firebase_benchmark.png)
+![Application image](https://sthreepublicproject.s3.ap-south-1.amazonaws.com/firebase_benchmark-2.png)
 
 This repository includes a Firestore benchmark tool designed to measure:
 [Github Repo](https://github.com/vp21-sudo/firebase-benchmark)
